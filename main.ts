@@ -11,6 +11,10 @@
 // two cold facts. The death already happened at 20% — the 1% on screen
 // was never real, the display was simply lagging behind the corpse.
 // The joke is a bug report: the percentage lied, and the machine owns it.
+//
+// Note the angle it avoids: no charger, no unsaved work, no update.
+// The fresh claim is about the number itself — the battery gauge as an
+// unreliable narrator, confessing only after the fact.
 
 import { mkdirSync, writeFileSync } from "node:fs";
 
